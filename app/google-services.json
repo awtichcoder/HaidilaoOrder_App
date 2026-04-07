@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "476987454788",
+    "project_id": "hadlilaomodel",
+    "storage_bucket": "hadlilaomodel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476987454788:android:66683ca56a0e659e9a9311",
+        "android_client_info": {
+          "package_name": "com.example.lastnight2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnBUE76-5zNmTcQydkPqRDWM-HP18eFV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
